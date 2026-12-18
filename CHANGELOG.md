@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.2.1](https://github.com/uermel/ChimeraX-SpaceMouse/compare/chimerax-spacemouse-v0.2.0...chimerax-spacemouse-v0.2.1) (2026-12-18)
+
+
+### Documentation
+
+* Add wheel install option. ([#3](https://github.com/uermel/ChimeraX-SpaceMouse/issues/3)) ([2151650](https://github.com/uermel/ChimeraX-SpaceMouse/commit/21516506cbb472062b047d1050d607643d1f9638))
+
+
+### Miscellaneous Chores
+
+* use an available Python 3.12 for the lint job ([#5](https://github.com/uermel/ChimeraX-SpaceMouse/issues/5)) ([6076e7a](https://github.com/uermel/ChimeraX-SpaceMouse/commit/6076e7a8114060e5a5c5a6f7d92c03919346c81f))
+
 ## [0.2.0](https://github.com/uermel/ChimeraX-SpaceMouse/compare/chimerax-spacemouse-v0.1.0...chimerax-spacemouse-v0.2.0) (2026-03-12)
 
 
